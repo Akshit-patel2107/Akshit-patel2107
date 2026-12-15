@@ -246,8 +246,8 @@
     <img src="https://img.shields.io/badge/GitHub-Akshit--patel2107-080B18?style=for-the-badge&logo=github&logoColor=E7E9F5&labelColor=15152D" alt="GitHub" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/akshitpatel2017/">
-    <img src="https://img.shields.io/badge/LinkedIn-akshitpatel2017-080B18?style=for-the-badge&logo=linkedin&logoColor=E7E9F5&labelColor=15152D" alt="LinkedIn" />
+  <a href="https://www.linkedin.com/in/akshitpatel2107/">
+    <img src="https://img.shields.io/badge/LinkedIn-akshitpatel2107-080B18?style=for-the-badge&logo=linkedin&logoColor=E7E9F5&labelColor=15152D" alt="LinkedIn" />
   </a>
   <br /><br />
   <sub>Anand, Gujarat, India</sub>
