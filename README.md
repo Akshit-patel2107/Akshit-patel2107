@@ -249,6 +249,10 @@
   <a href="https://www.linkedin.com/in/akshitpatel2107/">
     <img src="https://img.shields.io/badge/LinkedIn-akshitpatel2107-080B18?style=for-the-badge&logo=linkedin&logoColor=E7E9F5&labelColor=15152D" alt="LinkedIn" />
   </a>
+  &nbsp;&nbsp;
+  <a href="mailto:akshitpatel2107@gmail.com">
+    <img src="https://img.shields.io/badge/Email-akshitpatel2107%40gmail.com-080B18?style=for-the-badge&logo=gmail&logoColor=E7E9F5&labelColor=15152D" alt="Email" />
+  </a>
   <br /><br />
   <sub>Anand, Gujarat, India</sub>
   <br /><br />
