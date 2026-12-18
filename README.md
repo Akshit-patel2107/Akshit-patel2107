@@ -41,7 +41,7 @@
   <h3>MILESTONES &amp; RECOGNITION</h3>
   <br />
   <a href="https://github.com/Akshit-patel2107/ROADSHOW-">
-    <img src="assets/milestone-ideathon.png" alt="IIT Bombay x Maruti Suzuki Ideathon — 6th Rank All Over India — ROADSHOW by Akshit Patel and Shrey Patel" width="92%" />
+    <img src="assets/milestone-ideathon.png" alt="IIT Bombay x Maruti Suzuki Ideathon — 6th Rank All Over India — ROADSHOW by Akshit Patel" width="92%" />
   </a>
   <br />
   <sub>Project: <a href="https://github.com/Akshit-patel2107/ROADSHOW-">ROADSHOW</a> &nbsp;&middot;&nbsp; Team: Akshit Patel &amp; Shrey Patel</sub>
